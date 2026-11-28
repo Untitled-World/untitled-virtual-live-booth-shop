@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-virtual-live-booth-shop",
+  "kind": "virtual_live_booth_shop",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:41:44.072043+00:00",
+  "bundleCount": 1,
+  "fileCount": 12,
+  "totalBytes": 249624,
+  "files": [
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0313.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "598b007d4e9445a81d57316fd1d2bee7693751cb71def99b957a432a7a702a73",
+      "size": 16700,
+      "width": 210,
+      "height": 179
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0490.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "bd5c3089123033c35456ede244c259285f629878be55d6d4b2e32429a493fdbf",
+      "size": 19127,
+      "width": 460,
+      "height": 236
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0419.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "bd5c3089123033c35456ede244c259285f629878be55d6d4b2e32429a493fdbf",
+      "size": 19127,
+      "width": 460,
+      "height": 236
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0313-2.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "af6276f8ee0e347dc705f17648b7ea26a63a03bb50c18d3fe0472cd7fc1c67d4",
+      "size": 18911,
+      "width": 460,
+      "height": 236
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0183.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "05b786e71ba680c96baca9dae87b3fa11b313e98e35aa682d15bb4d5df349715",
+      "size": 36422,
+      "width": 460,
+      "height": 236
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0182.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "598b007d4e9445a81d57316fd1d2bee7693751cb71def99b957a432a7a702a73",
+      "size": 16700,
+      "width": 210,
+      "height": 179
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0183-2.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "e016a6df4f6048664e12d8c3155eedcb792f9dcb007fa0431b70c19a2f4cd145",
+      "size": 33848,
+      "width": 381,
+      "height": 215
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0419-2.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "fbd23a84edfcb45cba87b6ca5b84ef4daee94122a5471a9ea4db5dd46522b11c",
+      "size": 16917,
+      "width": 210,
+      "height": 179
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0182-2.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "af6276f8ee0e347dc705f17648b7ea26a63a03bb50c18d3fe0472cd7fc1c67d4",
+      "size": 18911,
+      "width": 460,
+      "height": 236
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0514.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "bd5c3089123033c35456ede244c259285f629878be55d6d4b2e32429a493fdbf",
+      "size": 19127,
+      "width": 460,
+      "height": 236
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0490-2.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "fbd23a84edfcb45cba87b6ca5b84ef4daee94122a5471a9ea4db5dd46522b11c",
+      "size": 16917,
+      "width": 210,
+      "height": 179
+    },
+    {
+      "path": "goods/thumbnail/virtual_shop_item_0514-2.png",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "fbd23a84edfcb45cba87b6ca5b84ef4daee94122a5471a9ea4db5dd46522b11c",
+      "size": 16917,
+      "width": 210,
+      "height": 179
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/virtual_live_booth_shop/goods/thumbnail",
+      "bundleName": "virtual_live_booth_shop/goods/thumbnail",
+      "sha256": "58294080c2f973235578bf7404c2c28fb636b8762f33a19b5b53b97f8fc83f7d",
+      "size": 65981
+    }
+  ],
+  "bundleBytes": 65981
+}

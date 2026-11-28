@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-virtual-live-booth-shop",
+  "kind": "virtual_live_booth_shop",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-virtual-live-booth-shop/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-virtual-live-booth-shop/",
+  "status": "ready"
+}
